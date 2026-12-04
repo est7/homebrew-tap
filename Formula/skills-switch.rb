@@ -1,29 +1,29 @@
 class SkillsSwitch < Formula
   desc "Manage Agent Skills, MCP servers, and system prompts from a terminal UI"
   homepage "https://github.com/est7/skills-switch-tui"
-  version "0.21.0"
+  version "0.22.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/est7/skills-switch-tui/releases/download/v0.21.0/skills-switch_0.21.0_darwin_arm64.tar.gz"
-      sha256 "5478425cdd674025bf49b2084fa7c51cf1260befd8042ad8c7db51496411c6ea"
+      url "https://github.com/est7/skills-switch-tui/releases/download/v0.22.0/skills-switch_0.22.0_darwin_arm64.tar.gz"
+      sha256 "3f7ff67283c4112a710918ee32b9c62508cdbbf91ae4c8f7877038bcde049957"
     end
 
     on_intel do
-      url "https://github.com/est7/skills-switch-tui/releases/download/v0.21.0/skills-switch_0.21.0_darwin_amd64.tar.gz"
-      sha256 "69377226c86696637d9fc063b40ea37c711ea3850b34b8a964bfa398679d7c88"
+      url "https://github.com/est7/skills-switch-tui/releases/download/v0.22.0/skills-switch_0.22.0_darwin_amd64.tar.gz"
+      sha256 "92c7223f67c515d866ab1e5bdfeb33913ffb2dd7c5a830201dfe968e36b717cf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/est7/skills-switch-tui/releases/download/v0.21.0/skills-switch_0.21.0_linux_arm64.tar.gz"
-      sha256 "8634fb87b6e937700c8d102b383a3b9995ba128980c01cb8550fce9f85796c11"
+      url "https://github.com/est7/skills-switch-tui/releases/download/v0.22.0/skills-switch_0.22.0_linux_arm64.tar.gz"
+      sha256 "ce2d1c24330b6f23c1de8c9c201488de9014b8ca94293118800042149aaa2cd1"
     end
 
     on_intel do
-      url "https://github.com/est7/skills-switch-tui/releases/download/v0.21.0/skills-switch_0.21.0_linux_amd64.tar.gz"
-      sha256 "6354ec850cd6b7be7f8bee1d14ca42985b29059f6767bb2eab5e73170bc62a5f"
+      url "https://github.com/est7/skills-switch-tui/releases/download/v0.22.0/skills-switch_0.22.0_linux_amd64.tar.gz"
+      sha256 "fbbf417d1520b4ecbab0d2884d44b6fbf8f63cef4d9a1eee97cbc04494da377f"
     end
   end
 
