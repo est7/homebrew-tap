@@ -7,25 +7,25 @@ class RexAmqAdapter < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/est7/rex-amq-adapter/releases/download/v0.34.0/rex-amq-adapter_0.34.0_darwin_arm64.tar.gz"
-      sha256 "cf8e765b154e2c3e4f05fcf233a329e445445060d321e1079a14b93f7583f539"
+      url "https://github.com/est7/rex-amq-adapter/releases/download/v0.35.0/rex-amq-adapter_0.35.0_darwin_arm64.tar.gz"
+      sha256 "41ad0e6557ed4691e3838928d310581cacff543439804cbabeb8a662e0f0d30a"
     end
 
     on_intel do
-      url "https://github.com/est7/rex-amq-adapter/releases/download/v0.34.0/rex-amq-adapter_0.34.0_darwin_amd64.tar.gz"
-      sha256 "580182afcc58c4d920f507274950b6751a1a83dd300f6df4133484e0e657a3f1"
+      url "https://github.com/est7/rex-amq-adapter/releases/download/v0.35.0/rex-amq-adapter_0.35.0_darwin_amd64.tar.gz"
+      sha256 "db740ddde5b9bda4f86bc18cee40889d479b299eb2e003a264ccfcb2555777cd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/est7/rex-amq-adapter/releases/download/v0.34.0/rex-amq-adapter_0.34.0_linux_arm64.tar.gz"
-      sha256 "3b19c001b6f96706d1852bc0a5f779911da75227ff2d4792ac12e7621774371d"
+      url "https://github.com/est7/rex-amq-adapter/releases/download/v0.35.0/rex-amq-adapter_0.35.0_linux_arm64.tar.gz"
+      sha256 "f5aff40527b69c9c6897581a5f813f97b3e0fba4de26c5ec1b93a1c4828c9c7c"
     end
 
     on_intel do
-      url "https://github.com/est7/rex-amq-adapter/releases/download/v0.34.0/rex-amq-adapter_0.34.0_linux_amd64.tar.gz"
-      sha256 "7124aa7e128f6724111d7b0b3b931057d8864614f9e936a770ea8fe8200e7202"
+      url "https://github.com/est7/rex-amq-adapter/releases/download/v0.35.0/rex-amq-adapter_0.35.0_linux_amd64.tar.gz"
+      sha256 "21cc028cd615d59f26c5a821fee475bfc89753b037d74cc87775601df8896612"
     end
   end
 
