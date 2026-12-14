@@ -7,25 +7,25 @@ class Corex < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/loaful/corex/releases/download/v0.37.0/corex_0.37.0_darwin_arm64.tar.gz"
-      sha256 "d012a5f2b0cf472b3eea5189a435031e80b7811921690c8540436615091ddff3"
+      url "https://github.com/loaful/corex/releases/download/v0.37.1/corex_0.37.1_darwin_arm64.tar.gz"
+      sha256 "080138c394d2d599dd046c5802cb5746f2bd98ee7c823778e35432e029d56f9b"
     end
 
     on_intel do
-      url "https://github.com/loaful/corex/releases/download/v0.37.0/corex_0.37.0_darwin_amd64.tar.gz"
-      sha256 "49382c6b728fd488f72f51e65847fc62b9153bb2ed4f9719eef95ffd7d0be147"
+      url "https://github.com/loaful/corex/releases/download/v0.37.1/corex_0.37.1_darwin_amd64.tar.gz"
+      sha256 "8b28da0b8b828d1b56e852ff58cd6dbf36d79748104b78dd5e6e485dd2335a69"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/loaful/corex/releases/download/v0.37.0/corex_0.37.0_linux_arm64.tar.gz"
-      sha256 "fb21bebc3bdb1534242edf9d964b79f61f93651b4fd5cbf1a6803186275096d6"
+      url "https://github.com/loaful/corex/releases/download/v0.37.1/corex_0.37.1_linux_arm64.tar.gz"
+      sha256 "746dc4e1eefc09ef4a3b862ff24e20f190a17efc82b7aba2e39b31d3b5c23662"
     end
 
     on_intel do
-      url "https://github.com/loaful/corex/releases/download/v0.37.0/corex_0.37.0_linux_amd64.tar.gz"
-      sha256 "21578136036158e7635ac911cf47aaf7c3fb67fbdfec7e4d3f46b5fd9ddb78c1"
+      url "https://github.com/loaful/corex/releases/download/v0.37.1/corex_0.37.1_linux_amd64.tar.gz"
+      sha256 "f2c5993479c649bec969636f4dc48f3c8a752dc8a6e72677f460aa09ae4ab367"
     end
   end
 
