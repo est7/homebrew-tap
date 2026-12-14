@@ -3,29 +3,29 @@ class RexAmqUi < Formula
   homepage "https://github.com/est7/rex-amq-ui"
   license "MIT"
 
-  depends_on "est7/tap/rex-amq-adapter"
+  depends_on "est7/tap/corex"
 
   on_macos do
     on_arm do
-      url "https://github.com/est7/rex-amq-ui/releases/download/v0.3.0/rex-amq-ui_0.3.0_darwin_arm64.tar.gz"
-      sha256 "7df879fa3216d1c40e819cffdebc1b85a52b9895bfaee443bc16286998a67063"
+      url "https://github.com/est7/rex-amq-ui/releases/download/v0.4.0/rex-amq-ui_0.4.0_darwin_arm64.tar.gz"
+      sha256 "ad8f934aadfb5960f781377723d643cf8f0773a5d7c862a77936dc7a2df086d7"
     end
 
     on_intel do
-      url "https://github.com/est7/rex-amq-ui/releases/download/v0.3.0/rex-amq-ui_0.3.0_darwin_amd64.tar.gz"
-      sha256 "0e4c9aecf407b5d3266306676538d8dc3ff7b36ba2b04d288157760622f5a813"
+      url "https://github.com/est7/rex-amq-ui/releases/download/v0.4.0/rex-amq-ui_0.4.0_darwin_amd64.tar.gz"
+      sha256 "b49fd266f45cc180e4596702958137b4d1ac8ca7ce4743eeeeb1e90af28ebedf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/est7/rex-amq-ui/releases/download/v0.3.0/rex-amq-ui_0.3.0_linux_arm64.tar.gz"
-      sha256 "21dba90b14fc5615d6211d03da4815d539075d6fe7cb82d99f524a6e2d7c472b"
+      url "https://github.com/est7/rex-amq-ui/releases/download/v0.4.0/rex-amq-ui_0.4.0_linux_arm64.tar.gz"
+      sha256 "6a2c650a33d38849f314be7d9515ada61fb26b61014705b29b3f132b32ac8bb7"
     end
 
     on_intel do
-      url "https://github.com/est7/rex-amq-ui/releases/download/v0.3.0/rex-amq-ui_0.3.0_linux_amd64.tar.gz"
-      sha256 "404631d3b2556a7bc372aeb6e50432233d51efc6f8a541899cabe9348b6d1a2e"
+      url "https://github.com/est7/rex-amq-ui/releases/download/v0.4.0/rex-amq-ui_0.4.0_linux_amd64.tar.gz"
+      sha256 "11a3f58127d54e398ca372b2b8f6a92d8be877a4241fbb335bb03d61962db873"
     end
   end
 
