@@ -3,7 +3,7 @@ class RexAmqUi < Formula
   homepage "https://github.com/est7/rex-amq-ui"
   license "MIT"
 
-  depends_on "est7/tap/corex"
+  depends_on "loaful/tap/corex"
 
   on_macos do
     on_arm do
