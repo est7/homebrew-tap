@@ -17,7 +17,13 @@ brew install avivsinai/tap/amq loaful/tap/corex
 corex install setup
 ```
 
-Existing installs from this tap move to `loaful/tap` on the next `brew upgrade`, through this tap's `tap_migrations.json`.
+Existing installs from this tap migrate through this tap's `tap_migrations.json`. When `loaful/tap` is already tapped, the next `brew update` (which `brew upgrade` runs) moves them there. Otherwise Homebrew does not tap an untrusted tap on its own; it prints the commands that finish the move:
+
+```sh
+brew tap loaful/tap
+brew trust loaful/tap/corex
+brew reinstall corex
+```
 
 Install `rex-history` (Cmd+Shift+C shows a Rex pane's full history, including Claude Code, Codex, pi and agy transcripts, in a floating Neovim), then load it from your Rex `init.lua` with the `dofile` line `brew info rex-history` prints:
 
