@@ -7,7 +7,7 @@ module SkillsSwitchFormula
   module_function
 
   def render(tag, checksum_text)
-    match = tag.match(/\Av(\d+\.\d+\.\d+(?:[-+][0-9A-Za-z.-]+)?)\z/)
+    match = tag.match(/\Av((?:0|[1-9]\d*)\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*))\z/)
     raise ArgumentError, "invalid release tag: #{tag}" unless match
 
     version = match[1]
