@@ -29,9 +29,34 @@ class UpdateSkillsSwitchFormulaTest < Minitest::Test
     assert_includes error.message, "missing checksum"
   end
 
+  def test_renders_multi_digit_version
+    formula = SkillsSwitchFormula.render("v10.20.30", CHECKSUMS.gsub("0.2.0", "10.20.30"))
+
+    assert_includes formula, 'version "10.20.30"'
+    assert_includes formula, "/releases/download/v10.20.30/skills-switch_10.20.30_linux_amd64.tar.gz"
+  end
+
   def test_rejects_invalid_release_tag
     assert_raises(ArgumentError) do
       SkillsSwitchFormula.render("latest", CHECKSUMS)
+    end
+  end
+
+  # Each tag gets matching checksums, so only the tag check can reject it.
+  %w[
+    v0.2.0-rc.1
+    v0.2.0-fix
+    v0.2.0+build.1
+    v0.2.0-rc.1+build.1
+    v00.2.0
+    v0.02.0
+    v0.2.00
+  ].each do |tag|
+    define_method("test_rejects_non_stable_tag_#{tag}") do
+      checksums = CHECKSUMS.gsub("0.2.0", tag.delete_prefix("v"))
+      error = assert_raises(ArgumentError) { SkillsSwitchFormula.render(tag, checksums) }
+
+      assert_includes error.message, "invalid release tag: #{tag}"
     end
   end
 end
