@@ -2,13 +2,11 @@
 
 Homebrew tap for est7 tools.
 
-Install `skills-switch` directly from this tap:
+`skills-switch` was renamed to `agentrig` (`rig`) and moved to [loaful/homebrew-tap](https://github.com/loaful/homebrew-tap). Install it from there:
 
 ```sh
-brew install est7/tap/skills-switch
+brew install loaful/tap/agentrig
 ```
-
-The `skills-switch` formula follows the latest stable GitHub release through an hourly workflow. Maintainers can also dispatch the workflow with an explicit stable tag (`vX.Y.Z`). Tags with a pre-release or build suffix are rejected.
 
 `corex` (AMQ messaging between coding agents in Rex terminals; depends on `avivsinai/tap/amq`) moved to [loaful/homebrew-tap](https://github.com/loaful/homebrew-tap). Install it from there, then set up its hooks:
 
